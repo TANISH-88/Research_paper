@@ -135,7 +135,7 @@ for split in ['train', 'val', 'test']:
                          if f.lower().endswith(('.png','.jpg','.jpeg'))])
             print(f"  {cls}: {count} images")
         else:
-            print(f"  {cls}: NOT FOUND ⚠️")
+            print(f"  {cls}: NOT FOUND ")
 ```
 
 Expected output:
@@ -194,7 +194,7 @@ model = ViTForImageClassification.from_pretrained(
 model.load_state_dict(torch.load('model.pth', map_location=device))
 model = model.to(device)
 model.eval()
-print(f"✅ Model loaded on {device}")
+print(f" Model loaded on {device}")
 ```
 
 ---
@@ -222,9 +222,9 @@ files = [
 for f in files:
     if os.path.exists(f):
         shutil.copy(f, out)
-        print(f"✅ Saved: {f}")
+        print(f" Saved: {f}")
     else:
-        print(f"⚠️  Not found: {f}")
+        print(f"  Not found: {f}")
 ```
 
 ---
@@ -321,4 +321,4 @@ MIT License — see [LICENSE](LICENSE)
 
 ---
 
-> **AIMS DTU Research Internship 2026** · Explainable AI Track
+> 
