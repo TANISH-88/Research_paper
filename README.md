@@ -1,6 +1,5 @@
 # 🫁 Explainable AI for Chest X-Ray Classification
 
-> **AIMS DTU Research Internship 2026** · Explainable Computer Vision  
 > ViT-Base/16 · EigenGradCAM · GMAR · SHAP · Novel EBLI Metric
 
 [![Python](https://img.shields.io/badge/Python-3.8+-blue?logo=python)](https://python.org)
